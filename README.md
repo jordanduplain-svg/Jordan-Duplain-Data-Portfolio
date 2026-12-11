@@ -19,7 +19,7 @@ Je monte progressivement mes compétences en Python (Pandas, scikit-learn), SQL 
 
 - `/aicha_medecine` : analyse de données de thèse médicale (nettoyage avec Pandas, visualisations et courbes).  
 - `/pandas_cleaning` : exemples de nettoyage / transformation de données.  
-- `/SQL_Distribution_Pieces_Auto` : analyse SQL (PostgreSQL) d'un distributeur fictif de pièces auto : taux de service, marges, fonctions de fenêtre et une petite enquête sur une plateforme qui décroche.  
+- `/SQL_Distribution_Pieces_Auto` : analyse SQL (PostgreSQL) d'un distributeur fictif de pièces auto : jointures, CTE, taux de service, marges et fonctions de fenêtre.  
 
 ## Pourquoi ce portfolio ?
 
